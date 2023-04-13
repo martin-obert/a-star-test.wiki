@@ -1,0 +1,2 @@
+- shold always think of a pre-load async things in `Start`, register, initialize and validate in `Awake`
+- game will start on state `InGame` rather automatically, this was issue with pre-loading the addressables but the rest of the systems wanted to run already. So it should listen for propagated event something like `InGame` state change
